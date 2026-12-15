@@ -1,0 +1,59 @@
+{
+  "name": "dsh-model-highlight",
+  "version": "0.1.0",
+  "description": "Spot the active model and provider before sending in DeepSeek Harness. DSH 模型高亮，发送前看清模型和渠道，一键切回日常选择。",
+  "author": "zeusxx",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "assets/icon-180.png",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    },
+    "engines": {
+      "dsh": "0.2.2-rc.5 || 0.3.0-rc.1"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "model-picker",
+    "model-switcher",
+    "模型高亮",
+    "模型切换"
+  ],
+  "icon": "./assets/icon-180.png",
+  "scripts": {
+    "test": "node --check client.js && node --test test/highlight.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeusxx/dsh-model-highlight.git"
+  },
+  "homepage": "https://github.com/zeusxx/dsh-model-highlight#readme",
+  "bugs": {
+    "url": "https://github.com/zeusxx/dsh-model-highlight/issues"
+  }
+}
